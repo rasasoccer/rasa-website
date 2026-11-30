@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">  <!-- prototype: remove at launch -->
+<title>Schedule & Standings · RASA</title>
+<meta name="description" content="This week's RASA games, recent results and standings for every division.">
+<meta name="theme-color" content="#064e3b">
+<link rel="icon" type="image/png" href="../assets/img/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/pages/league.css">
+</head>
+<body data-page="league" data-root="../">
+<div class="proto">Prototype of the new RASA website. The current site is still at <a href="https://www.rasasoccer.ca">rasasoccer.ca</a>.</div>
+<header id="site-head" class="site-head"></header>
+<main>
+<section class="page-hero"><div class="wrap"><h1>Schedule &amp; Standings</h1><p><span id="seasonLine">This week’s games, recent results and the table for every division.</span></p></div></section>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>Standings</h2><span class="muted small" id="updated"></span></div>
+    <div class="tabs" role="tablist" id="divTabs"></div>
+    <div id="table"><div class="empty">Loading standings…</div></div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap two-col">
+    <div><h2>Next 7 days</h2><div id="upcoming"><div class="empty">Loading games…</div></div></div>
+    <div><h2>Recent results</h2><div id="results"><div class="empty">Loading results…</div></div></div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="card app-card">
+      <div><h3>Everything else is in the RASA app</h3><p class="muted">The full season schedule, team pages, leaders, adding games to your calendar, and game reports.</p></div>
+      <a class="btn btn-primary" id="appLink" href="https://app.rasasoccer.ca/">Open the app</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer id="site-foot"></footer>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/league-data.js"></script>
+<script src="../assets/js/pages/league.js"></script>
+</body>
+</html>

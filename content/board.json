@@ -1,0 +1,12 @@
+{
+  "_help": "The board and league contacts. Privacy rule: first names and titles only. Emails must be league role addresses (like president@rasasoccer.ca), never personal ones.",
+  "intro": "RASA is a non-profit society run by volunteers. The board is elected by the member teams at the annual general meeting.",
+  "people": [
+    { "role": "President", "name": "", "email": "", "draft": true },
+    { "role": "Vice-President", "name": "", "email": "", "draft": true },
+    { "role": "Treasurer", "name": "", "email": "", "draft": true },
+    { "role": "Secretary", "name": "", "email": "", "draft": true },
+    { "role": "Statistician", "name": "", "email": "stats@rasasoccer.ca", "draft": true },
+    { "role": "Referee Coordinator", "name": "", "email": "", "draft": true }
+  ]
+}

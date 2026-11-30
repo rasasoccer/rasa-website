@@ -1,0 +1,8 @@
+/* Schedule & Standings page */
+.two-col{display:grid;gap:28px;grid-template-columns:1fr 1fr}
+@media (max-width:860px){ .two-col{grid-template-columns:1fr} }
+.app-card{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.app-card h3{margin-bottom:.2em}
+.app-card p{margin:0}
+#table td.team b{font-weight:600}
+#table .rank{color:var(--muted);width:36px}

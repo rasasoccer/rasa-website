@@ -1,0 +1,14 @@
+{
+  "_help": "The Join page. Each step is a card. Set draft to true until the board has confirmed the wording.",
+  "intro": "RASA runs a fall-to-spring league for adult teams across Division 1, Division 2 and Masters, plus the League's Cup.",
+  "steps": [
+    { "title": "Enter a team", "body": "Team registration for the next season opens before the season starts. Managers register the team and add players online.", "button": "Register", "link": "registration", "draft": true },
+    { "title": "Looking for a team?", "body": "Players without a team can contact the league and we'll try to connect you with a team that needs players.", "button": "Contact us", "link": "../contact/", "draft": true },
+    { "title": "Become a referee", "body": "We're always looking for referees and assistant referees. Games are on weekday evenings and weekends.", "button": "Contact us", "link": "../contact/", "draft": true }
+  ],
+  "faq": [
+    { "q": "When is the season?", "a": "The season runs from September to spring. See the schedule for this season's dates.", "draft": true },
+    { "q": "How much does it cost?", "a": "Team fees are set by the board each season.", "draft": true },
+    { "q": "What age is Masters?", "a": "To be confirmed by the board.", "draft": true }
+  ]
+}

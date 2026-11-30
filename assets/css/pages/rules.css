@@ -1,0 +1,4 @@
+/* Rules page */
+.rule{margin-bottom:28px}
+.docs{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.docs li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px}

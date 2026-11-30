@@ -1,0 +1,12 @@
+{
+  "_help": "Rules and documents. Each section is a heading with paragraphs (separate with \\n\\n). docs are links to PDFs or pages.",
+  "sections": [
+    { "title": "Laws of the game", "body": "League games follow the FIFA Laws of the Game, with the league modifications below.", "draft": true },
+    { "title": "Game day", "body": "Teams must arrive with enough time to check in with the referee before kick-off. Home teams provide the game ball and corner flags.", "draft": true },
+    { "title": "Discipline", "body": "Cautions and send-offs are recorded from referee reports. Suspensions are set by the discipline committee.", "draft": true }
+  ],
+  "docs": [
+    { "title": "RASA Bylaws", "url": "", "draft": true },
+    { "title": "League rules (PDF)", "url": "", "draft": true }
+  ]
+}

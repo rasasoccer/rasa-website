@@ -1,0 +1,13 @@
+{
+  "_help": "Fields used for league games. map is a Google Maps link. pitches lists the pitch names used in the schedule.",
+  "items": [
+    { "name": "Hugh Boyd Park", "address": "4040 Francis Rd, Richmond", "pitches": ["Red", "Blue", "Oval", "South"], "map": "https://maps.app.goo.gl/pQwqAB7nWvmvmJ8J6" },
+    { "name": "King George Park", "address": "4100 No. 5 Road, Richmond", "pitches": [], "map": "https://maps.app.goo.gl/CnUgCLmYB2RJU2s38" },
+    { "name": "Minoru Park", "address": "7191 Granville Ave, Richmond", "pitches": ["Oval", "2", "3"], "map": "https://maps.app.goo.gl/ppvnEuEzwm6VSPF68" },
+    { "name": "South Arm Park", "address": "Richmond", "pitches": ["1", "3", "4"], "map": "https://maps.app.goo.gl/3fSPq96UiDNkoXKe8" },
+    { "name": "A.R. MacNeill Secondary", "address": "6611 No. 4 Rd, Richmond", "pitches": ["North", "South"], "map": "https://maps.app.goo.gl/RvmxWJL3US9WB8g48" },
+    { "name": "Matthew McNair Secondary", "address": "9500 No. 4 Rd, Richmond", "pitches": [], "map": "https://maps.app.goo.gl/QzLTyeNfBYdbUtAY9" },
+    { "name": "Richmond Secondary", "address": "7171 Minoru Blvd, Richmond", "pitches": [], "map": "https://maps.app.goo.gl/fFhccXAw6F6FH1oh6" },
+    { "name": "London Secondary", "address": "6600 Williams Rd, Richmond", "pitches": [], "map": "https://maps.app.goo.gl/tpyB6q6h3DgQhHNW6" }
+  ]
+}

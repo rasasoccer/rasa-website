@@ -1,0 +1,15 @@
+{
+  "_help": "League-wide settings used on every page. Edit the values, keep the names in quotes the same.",
+  "name": "Richmond Adult Soccer Association",
+  "short": "RASA",
+  "tagline": "Adult recreational soccer in Richmond, BC",
+  "season": "Winter 2026–27",
+  "appUrl": "https://app.rasasoccer.ca/",
+  "dataUrl": "https://app.rasasoccer.ca/",
+  "registrationUrl": "https://www.rasasoccer.ca/",
+  "contactEmail": "",
+  "social": [
+    { "name": "Instagram", "url": "", "draft": true },
+    { "name": "Facebook", "url": "", "draft": true }
+  ]
+}

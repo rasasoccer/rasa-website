@@ -1,0 +1,4 @@
+/* Sponsors page */
+.sponsor{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;min-height:150px;text-decoration:none;color:var(--ink)}
+.sponsor img{max-height:80px;width:auto}
+.pitch-card{text-align:center;padding:36px 24px}

@@ -1,0 +1,7 @@
+/* Join page */
+.step-card{display:flex;flex-direction:column}
+.step-card p{flex:1}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.faq details + details{margin-top:10px}
+.faq summary{font-weight:600;cursor:pointer}
+.faq details p{margin:.6em 0 0}
