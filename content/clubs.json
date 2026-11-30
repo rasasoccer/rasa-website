@@ -1,0 +1,25 @@
+{
+  "_help": "One entry per club. key must match the club's name in the schedule (as the app uses it). code is the 3-letter short name for the match strip. color is the badge colour until real crests arrive: put a crest image in assets/img/clubs/ and its file name in logo (e.g. \"hammers.png\").",
+  "clubs": [
+    { "key": "RICHMOND ALL B.", "name": "Richmond All Blacks", "code": "RAB", "color": "#111111", "logo": "" },
+    { "key": "RFC HIBS",        "name": "RFC Hibs",            "code": "HIB", "color": "#0b7a3b", "logo": "" },
+    { "key": "AC RICHMOND",     "name": "AC Richmond",         "code": "ACR", "color": "#c8102e", "logo": "" },
+    { "key": "UNICORN FC",      "name": "Unicorn FC",          "code": "UNI", "color": "#7b3fe4", "logo": "" },
+    { "key": "UNITED FC",       "name": "United FC",           "code": "UTD", "color": "#b91c1c", "logo": "" },
+    { "key": "RANGERS FC",      "name": "Rangers FC",          "code": "RAN", "color": "#1d4ed8", "logo": "" },
+    { "key": "FREEBIRD FC",     "name": "Freebird FC",         "code": "FRE", "color": "#0284c7", "logo": "" },
+    { "key": "HEATHERBRAE",     "name": "Heatherbrae",         "code": "HEA", "color": "#7c2d12", "logo": "" },
+    { "key": "RICHLADS FC",     "name": "Richlads FC",         "code": "RLA", "color": "#b45309", "logo": "" },
+    { "key": "LION ROCK",       "name": "Lion Rock",           "code": "LRK", "color": "#a16207", "logo": "" },
+    { "key": "HAMMERS FC",      "name": "Hammers FC",          "code": "HAM", "color": "#7a263a", "logo": "" },
+    { "key": "EPFC LIONS",      "name": "EPFC Lions",          "code": "EPF", "color": "#d97706", "logo": "" },
+    { "key": "RUFC GRADUATES",  "name": "RUFC Graduates",      "code": "RUG", "color": "#1e3a8a", "logo": "" },
+    { "key": "CLUB IRELAND R.", "name": "Club Ireland Rovers", "code": "CIR", "color": "#15803d", "logo": "" },
+    { "key": "MAINLAND UNITE.", "name": "Mainland United",     "code": "MAI", "color": "#be123c", "logo": "" },
+    { "key": "WEST COAST CUR.", "name": "West Coast Current",  "code": "WCC", "color": "#0e7490", "logo": "" },
+    { "key": "RICHMOND ATHLE.", "name": "Richmond Athletics FC","code": "RAF", "color": "#2563eb", "logo": "" },
+    { "key": "RICHMOND OLD B.", "name": "Richmond Old Blacks", "code": "ROB", "color": "#374151", "logo": "" },
+    { "key": "RAIN CITY GUNN.", "name": "Rain City Gunners",   "code": "RCG", "color": "#dc2626", "logo": "" },
+    { "key": "GLORY FC",        "name": "Glory FC",            "code": "GLO", "color": "#9333ea", "logo": "" }
+  ]
+}

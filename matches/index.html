@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">  <!-- prototype: remove at launch -->
+<title>Matches · RASA</title>
+<meta name="description" content="RASA fixtures and results for every division.">
+<meta name="theme-color" content="#064e3b">
+<link rel="icon" type="image/png" href="../assets/img/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/pages/matches.css">
+</head>
+<body data-page="matches" data-root="../">
+<div class="proto">Prototype of the new RASA website. The current site is still at <a href="https://www.rasasoccer.ca">rasasoccer.ca</a>.</div>
+<div id="club-strip"></div>
+<header id="site-head" class="site-head"></header>
+<div id="ticker"></div>
+<main>
+<section class="page-hero"><div class="wrap"><h1>Matches</h1><p><span id="seasonLine">Fixtures and results for every division.</span></p></div></section>
+<section class="section">
+  <div class="wrap">
+    <div class="filters">
+      <div class="tabs underline" role="tablist" id="fTabs"><button role="tab" aria-selected="true" data-v="fixtures">Fixtures</button><button role="tab" aria-selected="false" data-v="results">Results</button></div>
+      <div class="selects">
+        <label><span class="sr-only">Competition</span><select class="pick" id="fDiv"><option value="">All games</option></select></label>
+        <label><span class="sr-only">Club</span><select class="pick" id="fClub"><option value="">All clubs</option></select></label>
+      </div>
+    </div>
+    <div id="matchList"><div class="empty">Loading matches…</div></div>
+  </div>
+</section>
+</main>
+<footer id="site-foot"></footer>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/league-data.js"></script>
+<script src="../assets/js/pages/matches.js"></script>
+</body>
+</html>
