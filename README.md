@@ -24,7 +24,8 @@ Most text lives in `content/` as simple JSON files. Edit the text between the qu
 | File | What's in it |
 |---|---|
 | `content/site.json` | League name, season, links (app, registration), contact email, social media |
-| `content/news.json` | News posts (newest first) |
+| `content/news.json` | News posts (newest first). The newest is the big story on the home page; add a photo to `assets/img/news/` and its name as `image` |
+| `content/clubs.json` | Each club's 3-letter code, badge colour, and crest image (`assets/img/clubs/`) |
 | `content/join.json` | The Join page: steps and questions |
 | `content/fields.json` | Fields, addresses, pitches, map links |
 | `content/rules.json` | Rules sections and documents |

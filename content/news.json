@@ -1,11 +1,12 @@
 {
-  "_help": "Newest first. date is YYYY-MM-DD. body can have several paragraphs separated by a blank line (\\n\\n). Set draft to true while it's being written; drafts show a 'Draft' tag.",
+  "_help": "Newest first. date is YYYY-MM-DD. body: paragraphs separated by a blank line (\\n\\n). image (optional): a photo in assets/img/news/ (e.g. \"cup-final.jpg\"); without one, the story shows on a green background. Set draft to true while it's being written.",
   "items": [
     {
       "date": "2026-11-30",
       "title": "Our new website is under construction",
       "body": "We're building a new home for RASA online, with the schedule, standings and league information all in one place.\n\nIn the meantime, the RASA app at app.rasasoccer.ca has the live schedule, standings, leaders and Add to Calendar.",
-      "draft": true
+      "draft": true,
+      "image": ""
     }
   ]
 }

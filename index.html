@@ -5,69 +5,90 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">  <!-- prototype: remove at launch -->
 <title>RASA – Richmond Adult Soccer Association</title>
-<meta name="description" content="Richmond Adult Soccer Association: adult recreational soccer in Richmond, BC. Schedule, standings, fields and how to join.">
+<meta name="description" content="Richmond Adult Soccer Association: adult soccer in Richmond, BC. Matches, table, stats, clubs and how to join.">
 <meta name="theme-color" content="#064e3b">
 <link rel="icon" type="image/png" href="assets/img/icon-192.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/pages/home.css">
 </head>
 <body data-page="home" data-root="">
 <div class="proto">Prototype of the new RASA website. The current site is still at <a href="https://www.rasasoccer.ca">rasasoccer.ca</a>.</div>
+<div id="club-strip"></div>
 <header id="site-head" class="site-head"></header>
+<div id="ticker"></div>
 <main>
-<section class="home-hero">
+<section class="home-top">
+  <div class="wrap home-grid">
+    <article class="feature" id="feature"></article>
+    <aside class="side">
+      <div class="panel next-match" id="nextMatch"></div>
+      <nav class="panel quick" aria-label="Quick links">
+        <a href="join/"><b>Join the league</b><span>Enter a team, find a team or referee</span></a>
+        <a href="fields/"><b>Fields</b><span>Where we play, with directions</span></a>
+        <a href="rules/"><b>Rules</b><span>League rules and discipline</span></a>
+        <a id="appQuick" href="https://app.rasasoccer.ca/"><b>RASA app</b><span>Your team, calendar and game reports</span></a>
+      </nav>
+    </aside>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap">
-    <img class="hero-crest" src="assets/img/crest.svg" alt="Richmond Adult Soccer Association crest" width="220" height="220">
-    <div class="hero-text">
-      <p class="eyebrow" id="season">Adult soccer in Richmond, BC</p>
-      <h1>Richmond Adult Soccer Association</h1>
-      <p class="lead">Division 1, Division 2 and Masters, plus the League’s Cup. Volunteer-run, community-first soccer for adults in Richmond.</p>
-      <div class="btn-row">
-        <a class="btn btn-light" href="join/">Join the league</a>
-        <a class="btn btn-ghost on-dark" href="league/">Schedule &amp; standings</a>
-      </div>
+    <div class="section-head"><h2>Matches</h2>
+      <div class="tabs" role="tablist" id="mTabs"><button role="tab" aria-selected="true" data-m="next">Fixtures</button><button role="tab" aria-selected="false" data-m="last">Results</button></div>
+    </div>
+    <div id="homeMatches" class="home-matches"><div class="empty">Loading matches…</div></div>
+    <p class="more-link"><a class="see-all" href="matches/">All matches</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-up">
+    <div class="panel">
+      <div class="panel-head"><h3>Table</h3><a class="see-all small" href="table/">Full table</a></div>
+      <div class="tabs underline" role="tablist" id="tTabs"></div>
+      <div id="miniTable"><div class="empty">Loading…</div></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head"><h3>Leaders</h3><a class="see-all small" href="stats/">All stats</a></div>
+      <div class="tabs underline" role="tablist" id="lTabs"><button role="tab" aria-selected="true" data-s="g">Goals</button><button role="tab" aria-selected="false" data-s="a">Assists</button></div>
+      <div id="leaders"><div class="empty">Loading…</div></div>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head"><h2>This week’s games</h2><a href="league/">Full schedule and standings →</a></div>
-    <div id="week" class="week"><div class="empty">Loading games…</div></div>
+    <div class="section-head"><h2>Clubs</h2><a class="see-all" href="clubs/">All clubs</a></div>
+    <div class="club-row" id="clubRow"></div>
+  </div>
+</section>
+
+<section class="section" id="moreNews" hidden>
+  <div class="wrap">
+    <div class="section-head"><h2>Latest news</h2><a class="see-all" href="news/">All news</a></div>
+    <div class="grid" id="newsGrid"></div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap">
-    <div class="grid quick">
-      <a class="card quick-card" href="join/"><h3>Join RASA</h3><p class="muted">Enter a team, find a team, or referee with us.</p></a>
-      <a class="card quick-card" href="fields/"><h3>Fields</h3><p class="muted">Where we play, with maps for every pitch.</p></a>
-      <a class="card quick-card" href="rules/"><h3>Rules</h3><p class="muted">League rules, discipline and bylaws.</p></a>
-      <a class="card quick-card" href="contact/"><h3>Contact</h3><p class="muted">Questions for the board or the league.</p></a>
+  <div class="wrap promo-grid">
+    <div class="promo join-promo">
+      <p class="eyebrow">Next season</p>
+      <h2>Play in RASA</h2>
+      <p>Division 1, Division 2 and Masters, plus the League’s Cup. Enter a team or find one to play on.</p>
+      <a class="btn btn-accent" href="join/">Join the league</a>
     </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head"><h2>News</h2><a href="news/">All news →</a></div>
-    <div id="news" class="news-list"></div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="app-band">
-      <div>
-        <h2>The RASA app</h2>
-        <p>Live schedule, standings and leaders, your team’s page, games in your phone’s calendar, and game reports for referees and managers.</p>
-        <a class="btn btn-light" id="appLink" href="https://app.rasasoccer.ca/">Open the app</a>
-      </div>
-      <img src="assets/img/crest.svg" alt="" width="140" height="140">
+    <div class="promo app-promo">
+      <p class="eyebrow">The RASA app</p>
+      <h2>Your team in your pocket</h2>
+      <p>Live schedule and table, your team’s page, games in your calendar, and game reports.</p>
+      <a class="btn btn-light" id="appLink" href="https://app.rasasoccer.ca/">Open the app</a>
+      <img src="assets/img/crest.svg" alt="" width="150" height="150">
     </div>
   </div>
 </section>

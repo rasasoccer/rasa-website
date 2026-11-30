@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">  <!-- prototype: remove at launch -->
+<title>Table · RASA</title>
+<meta name="description" content="RASA standings for Division 1, Division 2 and Masters.">
+<meta name="theme-color" content="#064e3b">
+<link rel="icon" type="image/png" href="../assets/img/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/pages/table.css">
+</head>
+<body data-page="table" data-root="../">
+<div class="proto">Prototype of the new RASA website. The current site is still at <a href="https://www.rasasoccer.ca">rasasoccer.ca</a>.</div>
+<div id="club-strip"></div>
+<header id="site-head" class="site-head"></header>
+<div id="ticker"></div>
+<main>
+<section class="page-hero"><div class="wrap"><h1>Table</h1><p><span id="updated">Standings for every division.</span></p></div></section>
+<section class="section">
+  <div class="wrap">
+    <div class="panel">
+      <div class="tabs underline" role="tablist" id="divTabs"></div>
+      <div id="table"><div class="empty">Loading the table…</div></div>
+    </div>
+    <p class="key small muted"><span class="key-top"></span> Top of the table · Form shows the last five league games, oldest first.</p>
+  </div>
+</section>
+</main>
+<footer id="site-foot"></footer>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/league-data.js"></script>
+<script src="../assets/js/pages/table.js"></script>
+</body>
+</html>
